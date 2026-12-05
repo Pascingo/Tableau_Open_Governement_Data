@@ -1,0 +1,625 @@
+"Jahr";"Kanton";"Bevölkerungstyp";"Anwesenheitsbewilligung";"Geburtsort";"Geschlecht";"Alter - Total"
+"2012";"Zürich";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1408575
+"2012";"Zürich";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";12878
+"2012";"Bern / Berne";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";992567
+"2012";"Bern / Berne";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";8762
+"2012";"Luzern";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";386082
+"2012";"Luzern";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2922
+"2012";"Uri";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";35693
+"2012";"Uri";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";442
+"2012";"Schwyz";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";149830
+"2012";"Schwyz";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1506
+"2012";"Obwalden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";36115
+"2012";"Obwalden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";423
+"2012";"Nidwalden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";41584
+"2012";"Nidwalden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";302
+"2012";"Glarus";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";39369
+"2012";"Glarus";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";674
+"2012";"Zug";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";116575
+"2012";"Zug";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1500
+"2012";"Fribourg / Freiburg";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";291445
+"2012";"Fribourg / Freiburg";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2505
+"2012";"Solothurn";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";259283
+"2012";"Solothurn";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1768
+"2012";"Basel-Stadt";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";187425
+"2012";"Basel-Stadt";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";3315
+"2012";"Basel-Landschaft";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";276537
+"2012";"Basel-Landschaft";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1370
+"2012";"Schaffhausen";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";77955
+"2012";"Schaffhausen";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";733
+"2012";"Appenzell Ausserrhoden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";53438
+"2012";"Appenzell Ausserrhoden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";286
+"2012";"Appenzell Innerrhoden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";15717
+"2012";"Appenzell Innerrhoden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";77
+"2012";"St. Gallen";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";487060
+"2012";"St. Gallen";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";3679
+"2012";"Graubünden / Grigioni / Grischun";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";193920
+"2012";"Graubünden / Grigioni / Grischun";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";8252
+"2012";"Aargau";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";627340
+"2012";"Aargau";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";4463
+"2012";"Thurgau";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";256213
+"2012";"Thurgau";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2431
+"2012";"Ticino";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";341652
+"2012";"Ticino";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2300
+"2012";"Vaud";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";734356
+"2012";"Vaud";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";9734
+"2012";"Valais / Wallis";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";321732
+"2012";"Valais / Wallis";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";8165
+"2012";"Neuchâtel";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";174554
+"2012";"Neuchâtel";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1593
+"2012";"Genève";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";463101
+"2012";"Genève";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";4107
+"2012";"Jura";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";70942
+"2012";"Jura";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";474
+"2013";"Zürich";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1425538
+"2013";"Zürich";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";13217
+"2013";"Bern / Berne";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1001232
+"2013";"Bern / Berne";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";7167
+"2013";"Luzern";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";390349
+"2013";"Luzern";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";3243
+"2013";"Uri";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";35865
+"2013";"Uri";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";515
+"2013";"Schwyz";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";151396
+"2013";"Schwyz";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1487
+"2013";"Obwalden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";36507
+"2013";"Obwalden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";406
+"2013";"Nidwalden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";41888
+"2013";"Nidwalden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";362
+"2013";"Glarus";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";39593
+"2013";"Glarus";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";567
+"2013";"Zug";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";118118
+"2013";"Zug";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1596
+"2013";"Fribourg / Freiburg";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";297671
+"2013";"Fribourg / Freiburg";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2056
+"2013";"Solothurn";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";261437
+"2013";"Solothurn";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2018
+"2013";"Basel-Stadt";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";189335
+"2013";"Basel-Stadt";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";3411
+"2013";"Basel-Landschaft";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";278656
+"2013";"Basel-Landschaft";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1387
+"2013";"Schaffhausen";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";78783
+"2013";"Schaffhausen";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";736
+"2013";"Appenzell Ausserrhoden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";53691
+"2013";"Appenzell Ausserrhoden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";219
+"2013";"Appenzell Innerrhoden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";15778
+"2013";"Appenzell Innerrhoden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";66
+"2013";"St. Gallen";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";491699
+"2013";"St. Gallen";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";3501
+"2013";"Graubünden / Grigioni / Grischun";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";194959
+"2013";"Graubünden / Grigioni / Grischun";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";8626
+"2013";"Aargau";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";636362
+"2013";"Aargau";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";4727
+"2013";"Thurgau";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";260278
+"2013";"Thurgau";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2377
+"2013";"Ticino";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";346539
+"2013";"Ticino";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2432
+"2013";"Vaud";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";749373
+"2013";"Vaud";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";9241
+"2013";"Valais / Wallis";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";327011
+"2013";"Valais / Wallis";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";8680
+"2013";"Neuchâtel";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";176402
+"2013";"Neuchâtel";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1431
+"2013";"Genève";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";469433
+"2013";"Genève";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2903
+"2013";"Jura";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";71738
+"2013";"Jura";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";325
+"2014";"Zürich";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1446354
+"2014";"Zürich";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";13725
+"2014";"Bern / Berne";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1009370
+"2014";"Bern / Berne";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";7723
+"2014";"Luzern";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";394604
+"2014";"Luzern";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";3339
+"2014";"Uri";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";36008
+"2014";"Uri";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";505
+"2014";"Schwyz";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";152759
+"2014";"Schwyz";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1402
+"2014";"Obwalden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";36834
+"2014";"Obwalden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";374
+"2014";"Nidwalden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";42080
+"2014";"Nidwalden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";360
+"2014";"Glarus";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";39794
+"2014";"Glarus";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";614
+"2014";"Zug";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";120089
+"2014";"Zug";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1644
+"2014";"Fribourg / Freiburg";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";303425
+"2014";"Fribourg / Freiburg";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1979
+"2014";"Solothurn";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";263719
+"2014";"Solothurn";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2033
+"2014";"Basel-Stadt";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";190580
+"2014";"Basel-Stadt";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";3370
+"2014";"Basel-Landschaft";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";281301
+"2014";"Basel-Landschaft";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1474
+"2014";"Schaffhausen";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";79417
+"2014";"Schaffhausen";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";988
+"2014";"Appenzell Ausserrhoden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";54064
+"2014";"Appenzell Ausserrhoden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";258
+"2014";"Appenzell Innerrhoden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";15854
+"2014";"Appenzell Innerrhoden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";105
+"2014";"St. Gallen";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";495824
+"2014";"St. Gallen";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";3520
+"2014";"Graubünden / Grigioni / Grischun";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";195886
+"2014";"Graubünden / Grigioni / Grischun";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";8054
+"2014";"Aargau";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";645277
+"2014";"Aargau";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";5870
+"2014";"Thurgau";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";263733
+"2014";"Thurgau";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2209
+"2014";"Ticino";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";350363
+"2014";"Ticino";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2508
+"2014";"Vaud";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";761446
+"2014";"Vaud";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";10798
+"2014";"Valais / Wallis";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";331763
+"2014";"Valais / Wallis";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";8087
+"2014";"Neuchâtel";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";177327
+"2014";"Neuchâtel";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1524
+"2014";"Genève";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";477385
+"2014";"Genève";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";4032
+"2014";"Jura";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";72410
+"2014";"Jura";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";393
+"2015";"Zürich";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1466424
+"2015";"Zürich";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";15578
+"2015";"Bern / Berne";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1017434
+"2015";"Bern / Berne";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";8898
+"2015";"Luzern";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";398762
+"2015";"Luzern";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";4154
+"2015";"Uri";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";35973
+"2015";"Uri";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";656
+"2015";"Schwyz";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";154093
+"2015";"Schwyz";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1713
+"2015";"Obwalden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";37076
+"2015";"Obwalden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";414
+"2015";"Nidwalden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";42420
+"2015";"Nidwalden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";376
+"2015";"Glarus";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";40028
+"2015";"Glarus";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";495
+"2015";"Zug";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";122134
+"2015";"Zug";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1794
+"2015";"Fribourg / Freiburg";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";307510
+"2015";"Fribourg / Freiburg";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2403
+"2015";"Solothurn";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";266418
+"2015";"Solothurn";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2754
+"2015";"Basel-Stadt";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";191817
+"2015";"Basel-Stadt";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";3370
+"2015";"Basel-Landschaft";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";283231
+"2015";"Basel-Landschaft";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1776
+"2015";"Schaffhausen";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";79836
+"2015";"Schaffhausen";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1182
+"2015";"Appenzell Ausserrhoden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";54543
+"2015";"Appenzell Ausserrhoden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";322
+"2015";"Appenzell Innerrhoden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";15974
+"2015";"Appenzell Innerrhoden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";119
+"2015";"St. Gallen";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";499065
+"2015";"St. Gallen";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";4386
+"2015";"Graubünden / Grigioni / Grischun";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";196610
+"2015";"Graubünden / Grigioni / Grischun";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";8341
+"2015";"Aargau";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";653675
+"2015";"Aargau";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";7433
+"2015";"Thurgau";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";267429
+"2015";"Thurgau";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2185
+"2015";"Ticino";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";351946
+"2015";"Ticino";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2904
+"2015";"Vaud";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";773407
+"2015";"Vaud";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";10189
+"2015";"Valais / Wallis";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";335696
+"2015";"Valais / Wallis";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";8425
+"2015";"Neuchâtel";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";178107
+"2015";"Neuchâtel";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1602
+"2015";"Genève";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";484736
+"2015";"Genève";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";4578
+"2015";"Jura";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";72782
+"2015";"Jura";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";439
+"2016";"Zürich";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1487969
+"2016";"Zürich";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";12956
+"2016";"Bern / Berne";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1026464
+"2016";"Bern / Berne";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";6355
+"2016";"Luzern";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";403397
+"2016";"Luzern";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2965
+"2016";"Uri";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";36145
+"2016";"Uri";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";313
+"2016";"Schwyz";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";155863
+"2016";"Schwyz";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1222
+"2016";"Obwalden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";37378
+"2016";"Obwalden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";286
+"2016";"Nidwalden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";42556
+"2016";"Nidwalden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";285
+"2016";"Glarus";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";40147
+"2016";"Glarus";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";367
+"2016";"Zug";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";123948
+"2016";"Zug";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1688
+"2016";"Fribourg / Freiburg";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";311963
+"2016";"Fribourg / Freiburg";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1761
+"2016";"Solothurn";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";269441
+"2016";"Solothurn";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1847
+"2016";"Basel-Stadt";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";193070
+"2016";"Basel-Stadt";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2896
+"2016";"Basel-Landschaft";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";285624
+"2016";"Basel-Landschaft";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1437
+"2016";"Schaffhausen";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";80769
+"2016";"Schaffhausen";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";837
+"2016";"Appenzell Ausserrhoden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";54954
+"2016";"Appenzell Ausserrhoden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";180
+"2016";"Appenzell Innerrhoden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";16003
+"2016";"Appenzell Innerrhoden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";95
+"2016";"St. Gallen";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";502552
+"2016";"St. Gallen";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2884
+"2016";"Graubünden / Grigioni / Grischun";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";197550
+"2016";"Graubünden / Grigioni / Grischun";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";7696
+"2016";"Aargau";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";663462
+"2016";"Aargau";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";5012
+"2016";"Thurgau";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";270709
+"2016";"Thurgau";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1858
+"2016";"Ticino";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";354375
+"2016";"Ticino";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2581
+"2016";"Vaud";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";784822
+"2016";"Vaud";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";9704
+"2016";"Valais / Wallis";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";339176
+"2016";"Valais / Wallis";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";7400
+"2016";"Neuchâtel";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";178567
+"2016";"Neuchâtel";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1261
+"2016";"Genève";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";489524
+"2016";"Genève";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";3598
+"2016";"Jura";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";73122
+"2016";"Jura";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";279
+"2017";"Zürich";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1504346
+"2017";"Zürich";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";12505
+"2017";"Bern / Berne";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1031080
+"2017";"Bern / Berne";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";5842
+"2017";"Luzern";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";406506
+"2017";"Luzern";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2938
+"2017";"Uri";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";36299
+"2017";"Uri";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";390
+"2017";"Schwyz";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";157301
+"2017";"Schwyz";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";964
+"2017";"Obwalden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";37575
+"2017";"Obwalden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";308
+"2017";"Nidwalden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";42969
+"2017";"Nidwalden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";314
+"2017";"Glarus";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";40349
+"2017";"Glarus";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";302
+"2017";"Zug";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";125421
+"2017";"Zug";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1748
+"2017";"Fribourg / Freiburg";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";315120
+"2017";"Fribourg / Freiburg";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1816
+"2017";"Solothurn";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";271432
+"2017";"Solothurn";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2573
+"2017";"Basel-Stadt";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";193908
+"2017";"Basel-Stadt";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2880
+"2017";"Basel-Landschaft";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";287023
+"2017";"Basel-Landschaft";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1565
+"2017";"Schaffhausen";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";81351
+"2017";"Schaffhausen";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";795
+"2017";"Appenzell Ausserrhoden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";55178
+"2017";"Appenzell Ausserrhoden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";142
+"2017";"Appenzell Innerrhoden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";16105
+"2017";"Appenzell Innerrhoden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";69
+"2017";"St. Gallen";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";504686
+"2017";"St. Gallen";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2987
+"2017";"Graubünden / Grigioni / Grischun";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";197888
+"2017";"Graubünden / Grigioni / Grischun";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";7178
+"2017";"Aargau";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";670988
+"2017";"Aargau";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";4597
+"2017";"Thurgau";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";273801
+"2017";"Thurgau";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1676
+"2017";"Ticino";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";353709
+"2017";"Ticino";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2967
+"2017";"Vaud";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";793129
+"2017";"Vaud";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";9026
+"2017";"Valais / Wallis";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";341463
+"2017";"Valais / Wallis";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";7568
+"2017";"Neuchâtel";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";177964
+"2017";"Neuchâtel";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1092
+"2017";"Genève";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";495249
+"2017";"Genève";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";3543
+"2017";"Jura";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";73290
+"2017";"Jura";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";236
+"2018";"Zürich";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1520968
+"2018";"Zürich";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";11661
+"2018";"Bern / Berne";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1034931
+"2018";"Bern / Berne";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";6409
+"2018";"Luzern";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";409557
+"2018";"Luzern";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2897
+"2018";"Uri";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";36433
+"2018";"Uri";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";406
+"2018";"Schwyz";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";159165
+"2018";"Schwyz";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";707
+"2018";"Obwalden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";37841
+"2018";"Obwalden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";325
+"2018";"Nidwalden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";43223
+"2018";"Nidwalden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";232
+"2018";"Glarus";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";40403
+"2018";"Glarus";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";340
+"2018";"Zug";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";126837
+"2018";"Zug";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1797
+"2018";"Fribourg / Freiburg";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";318760
+"2018";"Fribourg / Freiburg";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1737
+"2018";"Solothurn";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";273194
+"2018";"Solothurn";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2322
+"2018";"Basel-Stadt";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";194766
+"2018";"Basel-Stadt";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";3212
+"2018";"Basel-Landschaft";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";288132
+"2018";"Basel-Landschaft";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1566
+"2018";"Schaffhausen";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";81991
+"2018";"Schaffhausen";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";759
+"2018";"Appenzell Ausserrhoden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";55234
+"2018";"Appenzell Ausserrhoden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";121
+"2018";"Appenzell Innerrhoden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";16145
+"2018";"Appenzell Innerrhoden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";89
+"2018";"St. Gallen";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";507697
+"2018";"St. Gallen";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";3055
+"2018";"Graubünden / Grigioni / Grischun";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";198379
+"2018";"Graubünden / Grigioni / Grischun";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";7389
+"2018";"Aargau";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";678207
+"2018";"Aargau";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";4830
+"2018";"Thurgau";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";276472
+"2018";"Thurgau";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1867
+"2018";"Ticino";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";353343
+"2018";"Ticino";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2561
+"2018";"Vaud";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";799145
+"2018";"Vaud";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";8731
+"2018";"Valais / Wallis";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";343955
+"2018";"Valais / Wallis";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";7931
+"2018";"Neuchâtel";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";176850
+"2018";"Neuchâtel";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1203
+"2018";"Genève";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";499480
+"2018";"Genève";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";3799
+"2018";"Jura";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";73419
+"2018";"Jura";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";220
+"2019";"Zürich";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1539275
+"2019";"Zürich";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";10898
+"2019";"Bern / Berne";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1039426
+"2019";"Bern / Berne";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";6104
+"2019";"Luzern";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";413120
+"2019";"Luzern";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2799
+"2019";"Uri";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";36703
+"2019";"Uri";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";334
+"2019";"Schwyz";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";160480
+"2019";"Schwyz";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";695
+"2019";"Obwalden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";37930
+"2019";"Obwalden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";339
+"2019";"Nidwalden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";43087
+"2019";"Nidwalden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";193
+"2019";"Glarus";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";40590
+"2019";"Glarus";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";314
+"2019";"Zug";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";127642
+"2019";"Zug";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1816
+"2019";"Fribourg / Freiburg";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";321831
+"2019";"Fribourg / Freiburg";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1717
+"2019";"Solothurn";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";275247
+"2019";"Solothurn";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1913
+"2019";"Basel-Stadt";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";195844
+"2019";"Basel-Stadt";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";3369
+"2019";"Basel-Landschaft";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";289468
+"2019";"Basel-Landschaft";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1595
+"2019";"Schaffhausen";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";82348
+"2019";"Schaffhausen";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";665
+"2019";"Appenzell Ausserrhoden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";55445
+"2019";"Appenzell Ausserrhoden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";96
+"2019";"Appenzell Innerrhoden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";16128
+"2019";"Appenzell Innerrhoden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";64
+"2019";"St. Gallen";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";510734
+"2019";"St. Gallen";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2819
+"2019";"Graubünden / Grigioni / Grischun";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";199021
+"2019";"Graubünden / Grigioni / Grischun";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";7315
+"2019";"Aargau";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";685845
+"2019";"Aargau";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";4600
+"2019";"Thurgau";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";279547
+"2019";"Thurgau";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1846
+"2019";"Ticino";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";351491
+"2019";"Ticino";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2773
+"2019";"Vaud";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";805098
+"2019";"Vaud";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";10163
+"2019";"Valais / Wallis";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";345525
+"2019";"Valais / Wallis";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";8623
+"2019";"Neuchâtel";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";176496
+"2019";"Neuchâtel";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1294
+"2019";"Genève";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";504128
+"2019";"Genève";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";3314
+"2019";"Jura";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";73584
+"2019";"Jura";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";220
+"2020";"Zürich";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1553423
+"2020";"Zürich";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";7536
+"2020";"Bern / Berne";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1043081
+"2020";"Bern / Berne";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";4979
+"2020";"Luzern";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";416347
+"2020";"Luzern";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2333
+"2020";"Uri";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";36819
+"2020";"Uri";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";247
+"2020";"Schwyz";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";162157
+"2020";"Schwyz";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";635
+"2020";"Obwalden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";38108
+"2020";"Obwalden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";239
+"2020";"Nidwalden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";43520
+"2020";"Nidwalden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";179
+"2020";"Glarus";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";40851
+"2020";"Glarus";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";288
+"2020";"Zug";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";128794
+"2020";"Zug";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1360
+"2020";"Fribourg / Freiburg";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";325547
+"2020";"Fribourg / Freiburg";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1450
+"2020";"Solothurn";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";277462
+"2020";"Solothurn";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1817
+"2020";"Basel-Stadt";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";196735
+"2020";"Basel-Stadt";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2239
+"2020";"Basel-Landschaft";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";290969
+"2020";"Basel-Landschaft";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1501
+"2020";"Schaffhausen";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";83107
+"2020";"Schaffhausen";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";627
+"2020";"Appenzell Ausserrhoden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";55309
+"2020";"Appenzell Ausserrhoden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";72
+"2020";"Appenzell Innerrhoden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";16293
+"2020";"Appenzell Innerrhoden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";52
+"2020";"St. Gallen";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";514504
+"2020";"St. Gallen";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2147
+"2020";"Graubünden / Grigioni / Grischun";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";200096
+"2020";"Graubünden / Grigioni / Grischun";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";5717
+"2020";"Aargau";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";694072
+"2020";"Aargau";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";4331
+"2020";"Thurgau";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";282909
+"2020";"Thurgau";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1670
+"2020";"Ticino";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";350986
+"2020";"Ticino";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2179
+"2020";"Vaud";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";814762
+"2020";"Vaud";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";6697
+"2020";"Valais / Wallis";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";348503
+"2020";"Valais / Wallis";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";7082
+"2020";"Neuchâtel";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";175894
+"2020";"Neuchâtel";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1224
+"2020";"Genève";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";506343
+"2020";"Genève";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2755
+"2020";"Jura";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";73709
+"2020";"Jura";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";177
+"2021";"Zürich";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1564662
+"2021";"Zürich";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";7485
+"2021";"Bern / Berne";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1047422
+"2021";"Bern / Berne";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";5605
+"2021";"Luzern";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";420326
+"2021";"Luzern";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2371
+"2021";"Uri";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";37047
+"2021";"Uri";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";245
+"2021";"Schwyz";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";163689
+"2021";"Schwyz";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";681
+"2021";"Obwalden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";38435
+"2021";"Obwalden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";376
+"2021";"Nidwalden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";43894
+"2021";"Nidwalden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";196
+"2021";"Glarus";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";41190
+"2021";"Glarus";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";328
+"2021";"Zug";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";129787
+"2021";"Zug";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1171
+"2021";"Fribourg / Freiburg";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";329860
+"2021";"Fribourg / Freiburg";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1668
+"2021";"Solothurn";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";280245
+"2021";"Solothurn";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1820
+"2021";"Basel-Stadt";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";196036
+"2021";"Basel-Stadt";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2383
+"2021";"Basel-Landschaft";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";292817
+"2021";"Basel-Landschaft";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1713
+"2021";"Schaffhausen";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";83995
+"2021";"Schaffhausen";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";623
+"2021";"Appenzell Ausserrhoden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";55585
+"2021";"Appenzell Ausserrhoden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";132
+"2021";"Appenzell Innerrhoden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";16360
+"2021";"Appenzell Innerrhoden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";33
+"2021";"St. Gallen";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";519245
+"2021";"St. Gallen";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2292
+"2021";"Graubünden / Grigioni / Grischun";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";201376
+"2021";"Graubünden / Grigioni / Grischun";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";6979
+"2021";"Aargau";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";703086
+"2021";"Aargau";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";4440
+"2021";"Thurgau";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";285964
+"2021";"Thurgau";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1768
+"2021";"Ticino";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";352181
+"2021";"Ticino";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2537
+"2021";"Vaud";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";822968
+"2021";"Vaud";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";8595
+"2021";"Valais / Wallis";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";353209
+"2021";"Valais / Wallis";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";8393
+"2021";"Neuchâtel";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";176166
+"2021";"Neuchâtel";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1395
+"2021";"Genève";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";509448
+"2021";"Genève";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";3101
+"2021";"Jura";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";73798
+"2021";"Jura";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";223
+"2022";"Zürich";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1579967
+"2022";"Zürich";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";21353
+"2022";"Bern / Berne";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1051437
+"2022";"Bern / Berne";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";15046
+"2022";"Luzern";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";424851
+"2022";"Luzern";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";6259
+"2022";"Uri";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";37317
+"2022";"Uri";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";598
+"2022";"Schwyz";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";164920
+"2022";"Schwyz";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2000
+"2022";"Obwalden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";38700
+"2022";"Obwalden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";820
+"2022";"Nidwalden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";44420
+"2022";"Nidwalden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";514
+"2022";"Glarus";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";41471
+"2022";"Glarus";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";779
+"2022";"Zug";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";131164
+"2022";"Zug";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2262
+"2022";"Fribourg / Freiburg";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";334465
+"2022";"Fribourg / Freiburg";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";4437
+"2022";"Solothurn";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";282408
+"2022";"Solothurn";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";4334
+"2022";"Basel-Stadt";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";196786
+"2022";"Basel-Stadt";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";4954
+"2022";"Basel-Landschaft";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";294417
+"2022";"Basel-Landschaft";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";4580
+"2022";"Schaffhausen";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";85214
+"2022";"Schaffhausen";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1390
+"2022";"Appenzell Ausserrhoden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";55759
+"2022";"Appenzell Ausserrhoden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";662
+"2022";"Appenzell Innerrhoden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";16416
+"2022";"Appenzell Innerrhoden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";184
+"2022";"St. Gallen";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";525967
+"2022";"St. Gallen";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";6203
+"2022";"Graubünden / Grigioni / Grischun";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";202538
+"2022";"Graubünden / Grigioni / Grischun";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";9181
+"2022";"Aargau";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";711232
+"2022";"Aargau";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";10826
+"2022";"Thurgau";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";289650
+"2022";"Thurgau";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";4201
+"2022";"Ticino";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";354023
+"2022";"Ticino";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";5692
+"2022";"Vaud";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";830431
+"2022";"Vaud";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";17023
+"2022";"Valais / Wallis";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";357282
+"2022";"Valais / Wallis";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";12860
+"2022";"Neuchâtel";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";176571
+"2022";"Neuchâtel";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";3035
+"2022";"Genève";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";514114
+"2022";"Genève";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";7797
+"2022";"Jura";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";73865
+"2022";"Jura";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";844
+"2023";"Zürich";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1605508
+"2023";"Zürich";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";12780
+"2023";"Bern / Berne";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1063533
+"2023";"Bern / Berne";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";8848
+"2023";"Luzern";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";432744
+"2023";"Luzern";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";3729
+"2023";"Uri";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";37931
+"2023";"Uri";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";369
+"2023";"Schwyz";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";167403
+"2023";"Schwyz";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";996
+"2023";"Obwalden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";39272
+"2023";"Obwalden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";634
+"2023";"Nidwalden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";45016
+"2023";"Nidwalden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";260
+"2023";"Glarus";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";42056
+"2023";"Glarus";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";582
+"2023";"Zug";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";132556
+"2023";"Zug";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";1709
+"2023";"Fribourg / Freiburg";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";341537
+"2023";"Fribourg / Freiburg";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2730
+"2023";"Solothurn";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";286844
+"2023";"Solothurn";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2810
+"2023";"Basel-Stadt";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";200031
+"2023";"Basel-Stadt";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";3392
+"2023";"Basel-Landschaft";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";298837
+"2023";"Basel-Landschaft";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2777
+"2023";"Schaffhausen";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";87111
+"2023";"Schaffhausen";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";938
+"2023";"Appenzell Ausserrhoden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";56495
+"2023";"Appenzell Ausserrhoden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";242
+"2023";"Appenzell Innerrhoden";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";16585
+"2023";"Appenzell Innerrhoden";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";88
+"2023";"St. Gallen";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";535114
+"2023";"St. Gallen";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";3184
+"2023";"Graubünden / Grigioni / Grischun";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";204888
+"2023";"Graubünden / Grigioni / Grischun";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";8016
+"2023";"Aargau";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";726894
+"2023";"Aargau";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";6863
+"2023";"Thurgau";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";295220
+"2023";"Thurgau";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2850
+"2023";"Ticino";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";357720
+"2023";"Ticino";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";3295
+"2023";"Vaud";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";845870
+"2023";"Vaud";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";10687
+"2023";"Valais / Wallis";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";365844
+"2023";"Valais / Wallis";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";11738
+"2023";"Neuchâtel";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";178291
+"2023";"Neuchâtel";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";2042
+"2023";"Genève";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";524410
+"2023";"Genève";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";4834
+"2023";"Jura";"Ständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";74548
+"2023";"Jura";"Nichtständige Wohnbevölkerung";"Anwesenheitsbewilligung - Total";"Geburtsort - Total";"Geschlecht - Total";615
